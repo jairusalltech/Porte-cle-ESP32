@@ -1,0 +1,28 @@
+PORTE-CLÉS ESP32 30 BROCHES (DOIT DevKit V1) - FR et EN
+=========================================================
+
+Fichiers
+- Porte-cles ESP32 FR.f3d / EN.f3d : modèles Fusion (composants Noir, Jaune, Jaune texte, Rouge).
+- Porte-cles ESP32 FR.3mf / EN.3mf : les 4 composants dans un seul fichier.
+- STL FR\ et STL EN\ : un STL par filament, avec la même origine (ils s'emboîtent).
+- script\porte_cles_esp32.py : le script qui reconstruit les modèles dans Fusion.
+- apercu *.png : captures des modèles.
+
+Dimensions
+- 82 x 42 x 4,0 mm, trou d'anneau de 6 mm, pas des broches 3,5 mm.
+- Corps noir de 3,6 mm. Couleurs de la face incrustées de 0,6 mm dans le noir et en relief de 0,4 mm.
+- Légende du dos incrustée à plat sur 0,4 mm (2 couches), lisible vue de dessous.
+
+Pourquoi les couleurs ne s'arracheront pas
+- Chaque élément de couleur est logé dans un creux du noir (0,6 mm) : il tient par les flancs,
+  pas seulement posé sur le dessus.
+- Traits de 0,7 mm et plus (Arial Black) ; anneaux, cadres et antenne de 0,8 mm (2 passes de buse 0,4).
+- Pas de détail isolé plus petit que 0,5 mm (I2C sans « ² », pas de virgule ni de point médian).
+
+Dans Snapmaker Orca
+1. Importer les 4 STL d'une langue en même temps -> répondre Oui à « charger comme un seul objet
+   avec plusieurs pièces ».
+2. Filaments : Noir -> noir ; Jaune et Jaune texte -> jaune ; Rouge -> rouge.
+   (Jaune texte est séparé pour pouvoir mettre les chiffres en blanc plus tard, en 4 couleurs.)
+3. Hauteur de couche 0,2 mm (1re couche 0,2), buse 0,4, générateur de parois Arachne.
+4. Tour de purge activée. Le dos (avec la légende) va sur le plateau, tel quel : ne pas retourner.
